@@ -1,0 +1,6 @@
+{
+  "name": "Art Restoration & Neural Style Transfer",
+  "description": "Deep learning studio for AI-powered art restoration, crack and fading inpainting, and VGG neural style transfer with metrics & loss curves.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
